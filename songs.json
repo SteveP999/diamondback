@@ -1,1 +1,23 @@
-[]
+[
+  {
+    "id": "diamondback-into-the-night",
+    "num": "01",
+    "title": "Into the Night",
+    "artist": "Diamondback",
+    "album": "Diamondback",
+    "trackNumber": 1,
+    "albumOrder": 1,
+    "albumCover": "images/covers/diamondback-diamondback-ALBUM-cover.png",
+    "type": "single",
+    "isLatest": true,
+    "cover": "images/covers/diamondback-into-the-night-cover.png",
+    "audio": "https://www.dropbox.com/scl/fi/kuebv8yfesfht9r1zq545/Diamondback-Into-the-Night-Humanized-Master.mp3?rlkey=ov2bnwoa631d965ev2jhufj2f&raw=1",
+    "audioSrc": "https://www.dropbox.com/scl/fi/kuebv8yfesfht9r1zq545/Diamondback-Into-the-Night-Humanized-Master.mp3?rlkey=ov2bnwoa631d965ev2jhufj2f&raw=1",
+    "videos": [],
+    "includeOnRadio": true,
+    "includeOnHomepage": true,
+    "explicit": false,
+    "tags": [],
+    "streaming": {}
+  }
+]
