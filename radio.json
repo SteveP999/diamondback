@@ -2,12 +2,29 @@
   "artist": "Diamondback",
   "latestUrl": "latest.json",
   "featuredTrack": {
-    "title": "",
+    "title": "Lie To Me",
     "artist": "Diamondback",
-    "album": "",
-    "cover": "",
-    "audioSrc": "",
+    "album": "Diamondback",
+    "cover": "images/covers/diamondback-lie-to-me-cover.png",
+    "audioSrc": "https://www.dropbox.com/scl/fi/qhioz5yywrl40nhznlsfh/Diamondback-Lie-to-Me-Humanized-Master.mp3?rlkey=aypemr7436yhel37pgt0b8u13&raw=1",
     "videos": []
   },
-  "tracks": []
+  "tracks": [
+    {
+      "title": "Into the Night",
+      "artist": "Diamondback",
+      "album": "Diamondback",
+      "cover": "images/covers/diamondback-into-the-night-cover.png",
+      "audioSrc": "https://www.dropbox.com/scl/fi/kuebv8yfesfht9r1zq545/Diamondback-Into-the-Night-Humanized-Master.mp3?rlkey=ov2bnwoa631d965ev2jhufj2f&raw=1",
+      "videos": []
+    },
+    {
+      "title": "Lie To Me",
+      "artist": "Diamondback",
+      "album": "Diamondback",
+      "cover": "images/covers/diamondback-lie-to-me-cover.png",
+      "audioSrc": "https://www.dropbox.com/scl/fi/qhioz5yywrl40nhznlsfh/Diamondback-Lie-to-Me-Humanized-Master.mp3?rlkey=aypemr7436yhel37pgt0b8u13&raw=1",
+      "videos": []
+    }
+  ]
 }

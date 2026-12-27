@@ -1,11 +1,11 @@
 {
-  "title": "New Music Coming Soon",
+  "title": "Lie To Me",
   "artist": "Diamondback",
-  "album": "",
+  "album": "Diamondback",
   "type": "Latest Single",
-  "cover": "",
-  "image": "",
-  "audio": "",
-  "audioSrc": "",
+  "cover": "images/covers/diamondback-lie-to-me-cover.png",
+  "image": "images/covers/diamondback-lie-to-me-cover.png",
+  "audio": "https://www.dropbox.com/scl/fi/qhioz5yywrl40nhznlsfh/Diamondback-Lie-to-Me-Humanized-Master.mp3?rlkey=aypemr7436yhel37pgt0b8u13&raw=1",
+  "audioSrc": "https://www.dropbox.com/scl/fi/qhioz5yywrl40nhznlsfh/Diamondback-Lie-to-Me-Humanized-Master.mp3?rlkey=aypemr7436yhel37pgt0b8u13&raw=1",
   "videos": []
 }
